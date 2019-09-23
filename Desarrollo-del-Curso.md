@@ -129,15 +129,15 @@
 * La etiqueta `<span></span>` solo sirve para aplicar estilo a lo que está dentro de ella, no tiene otra particularidad.
 ```css
  #principal{
-      width: 500px;
+      width: 500px;/* define ancho */
       background-color:crimson;
       text-align: center;
-      margin: 15px auto;
-      padding: 15px;
-      border: 3px solid;
+      margin: 15px auto;/* [arriba,abajo] [izquierda,derecha] */
+      padding: 15px;/* [arriba, derecha, abajo, izquierda] */
+      border: 3px solid; /* [arriba, derecha, abajo, izquierda] */
       border-color:darkred;
-      border-radius: 20px 5px 15px 40px;
-      box-shadow: rgb(97, 96, 96) 5px 5px 10px;
+      border-radius: 20px 5px 15px 40px;/* arriba, derecha, abajo e izquierda */
+      box-shadow: rgb(97, 96, 96) 5px 5px 10px;/* color derecha abajo difuminado*/
 
   }
   #título{
