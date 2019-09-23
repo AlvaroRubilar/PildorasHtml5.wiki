@@ -46,8 +46,9 @@
 </section>
 
 ```
-* En Firefox y Chrome se debe hacer solo 1 h1
+* En Firefox y Chrome se debe hacer solo un`<h1>` porque los demás cambian de tamaño.
 * Seguimos trabajando con el archivo primera_web.html
+[Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo 5
 ### Etiquetas figure y figcaption,Nuevas y viejas etiquetas
 * figure inserta imagen
@@ -66,6 +67,7 @@
 | `<address></address>`| Para información de contacto. Debe ir dentro del **footer** |
 |`<time></time>`| Representa fecha y hora`<time datetime="2014-09-11">`|
 * Seguimos trabajando con el archivo primera_web.html.
+[Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo 6 Trabajando la apariencia
 ### Evolución
 <ol>
@@ -89,6 +91,7 @@
 
 * Hay selectores por etiqueta( body, h1, etc.), por id o por clase.
 * seguimos trabajando con primera_web.html y se ha incorporado miHojaDeEstilos.css
+[Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo 7 Modelo caja-contenedor. Float, margin y padding
 * `display: inline;` se distribuyen de forma horizontal y desaparecen los puntos
 * `float: left;` hace que el aside(barra lateral) este ubicado en la izquierda flotando.
