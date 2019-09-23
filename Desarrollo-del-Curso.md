@@ -121,3 +121,4 @@
 * Se aplica el selector CSS atributo valor ` p[name="misElementos"]`.
 * Si se usa el acento circunflejo ^ `p[name ^= "mis"]` se aplica a todos los valores que comiencen con "mis".
 * Si se usa el símbolo $ `p[name $= "os"]` se aplica a todos los valores que terminan con "os"
+* Si se usa el símbolo `*` `p[name *= "n"]` solo se aplica a los valores que contengan la letra "n"
