@@ -116,9 +116,15 @@
 
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo8 CSS3: Nuevos selectores, Nuevas Reglas
-[Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
+
 * El selector de clase `.miestilo` se puede aplicar a varios elementos, en cambio el selector de id `#mi estilo` solo se aplica a un elemento.
 * Se aplica el selector CSS atributo valor ` p[name="misElementos"]`.
 * Si se usa el acento circunflejo ^ `p[name ^= "mis"]` se aplica a todos los valores que comiencen con "mis".
 * Si se usa el símbolo $ `p[name $= "os"]` se aplica a todos los valores que terminan con "os"
 * Si se usa el símbolo `*` `p[name *= "n"]` solo se aplica a los valores que contengan la letra "n"
+* La pseudoclase`p:nth-child(2)` se aplica al segundo hijo del grupo de hermanos. Al usar `p:nth-child(odd)` se aplica solo a los hijos impares.
+* La pseudoclase `p:first-child` se aplica solo a los primer hijo.
+* La pseudoclase `p:last-child` se aplica a los último hijo.
+* La pseudoclase `p:only-child` se aplica solo a los hijos únicos.
+
+[Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
