@@ -126,5 +126,6 @@
 * La pseudoclase `p:first-child` se aplica solo a los primer hijo.
 * La pseudoclase `p:last-child` se aplica a los último hijo.
 * La pseudoclase `p:only-child` se aplica solo a los hijos únicos.
+* La etiqueta `<span></span>` solo sirve para aplicar estilo a lo que está dentro de ella, no tiene otra particularidad.
 
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
