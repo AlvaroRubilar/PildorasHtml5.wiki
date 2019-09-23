@@ -115,7 +115,7 @@
 
 
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
-## Vídeo8 CSS3: Nuevos selectores, Nuevas Reglas
+## Vídeo 8 CSS3: Nuevos selectores, Nuevas Reglas
 
 * El selector de clase `.miestilo` se puede aplicar a varios elementos, en cambio el selector de id `#mi estilo` solo se aplica a un elemento.
 * Se aplica el selector CSS atributo valor ` p[name="misElementos"]`.
