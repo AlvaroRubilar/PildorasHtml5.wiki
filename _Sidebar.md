@@ -7,4 +7,4 @@
 [Vídeo 5](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#v%C3%ADdeo-5)
 [Vídeo 6](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#v%C3%ADdeo-6-trabajando-la-apariencia)
 [Vídeo 7](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#v%C3%ADdeo-7-modelo-caja-contenedor-float-margin-y-padding)
-[Vídeo 8]()
+[Vídeo 8](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#v%C3%ADdeo-8-css3-nuevos-selectores-nuevas-reglas)
