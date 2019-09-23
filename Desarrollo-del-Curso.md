@@ -1,0 +1,102 @@
+# Desarrollo del Curso 
+## Vídeo 1 Presentación.
+## Vídeo 2 Conceptos Básicos.
+* Creación archivo primera_web.html
+## Vídeo 3
+* Etiquetas title, link y estructura del cuerpo
+* Seguimos trabajando con el archivo primera_web.html
+### Organización del body
+#### Cabecera
+```html
+<heather> </heather>
+
+```
+#### Barra de navegación
+```html
+<nav> </nav>
+```
+#### Barra Lateral
+```html
+<aside> </aside>
+```
+#### Conenido Principal
+```html
+<section> </section>
+```
+#### Información Institucional
+```html
+<footer> </footer>
+```
+#### Modelo caja contenedor (Tipo tabla)
+```html
+<div> </div>
+```
+## Vídeo 4
+* Estructura del cuerpo.
+* Nuevos Elementos Organizativos.
+* Padres hijos y hermanos.
+```html
+<section>
+    <article>
+        <h1></h1>
+        <p></p>
+        <footer></footer>
+    </article>
+</section>
+
+```
+* En Firefox y Chrome se debe hacer solo 1 h1
+* Seguimos trabajando con el archivo primera_web.html
+## Vídeo 5
+### Etiquetas figure y figcaption,Nuevas y viejas etiquetas
+* figure inserta imagen
+* figcaption comentario de la imagen.
+* Nuevas y viejas etiquetas.
+
+
+| Etiqueta | Uso Semántico en HTML5 |
+| --- | --- |
+| `<mark></mark>` | **Marcar un texto**, sin importancia ni énfasis. (De acuerdo a las circunstancias del momento) |
+| `<em></em>` | Para indicar **énfasis** en cursiva. Sustituye a la etiqueta `<i></i>`|
+| `<strong></strong>` | Marcar texto importante en negrita|
+|`<b></b>`| En desuso |
+|`<small></small>`| Presentar textos legales |
+| `<cite></cite>`| Títulos de libros, canciones, películas, trabajos propios |
+| `<address></address>`| Para información de contacto. Debe ir dentro del **footer** |
+|`<time></time>`| Representa fecha y hora`<time datetime="2014-09-11">`|
+* Seguimos trabajando con el archivo primera_web.html.
+## Vídeo 6 Trabajando la apariencia
+### Evolución
+<ol>
+ <li>HTML con atributos de etiquetas</li>
+ <li> Separación de estructura y apariencia
+  <ul>
+   <li>Estructura= HTML Apariencia=CSS</li>
+  </ul>
+ </li>
+ <li>Estructura=HTML5 Apariencia=CSS3</li>
+</ol>
+
+### ¿Dónde colocar el código CSS?
+1. En un archivo independiente
+    * Archivo independiente con extensión CSS.
+2. En la cabecera de documento HTML
+    * Dentro de la etiqueta head.
+3. Dentro de etiqueta
+    * Estilo inline. Casos muy concretos.
+### Selectores comunes en CSS
+
+* Hay selectores por etiqueta( body, h1, etc.), por id o por clase.
+* seguimos trabajando con primera_web.html y se ha incorporado miHojaDeEstilos.css
+## Vídeo 7 Modelo caja-contenedor. Float, margin y padding
+* `display: inline;` se distribuyen de forma horizontal y desaparecen los puntos
+* `float: left;` hace que el aside(barra lateral) este ubicado en la izquierda flotando.
+* `height:1200px` da el tamaño del bloque.
+* `margin-top:-4px;` disminuye el margen 4 hacia abajo.
+* `padding-top: 5px;` espacio entre el borde y el bloque.
+
+
+![margin padding border width height  ](https://sabe.io/classes/css/css-box-model-padding-border-margin/css-box-model.png "margin padding border width height" )
+* `<style></style>` tiene prioridad sobre el archivo  en el documento, se ubica en el head.
+* ` <li style="background-color: deepskyblue">` estilo en linea tiene prioridad sobre head y el archivo.
+* Seguimos trabajando con primera_web.html y se ha modifcado miHojaDeEstilos.css
