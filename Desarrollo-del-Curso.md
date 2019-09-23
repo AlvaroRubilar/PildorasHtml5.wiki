@@ -1,7 +1,9 @@
 # Desarrollo del Curso 
 ## Vídeo 1 Presentación.
+[Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo 2 Conceptos Básicos.
 * Creación archivo primera_web.html
+[Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo 3
 * Etiquetas title, link y estructura del cuerpo
 * Seguimos trabajando con el archivo primera_web.html
@@ -48,6 +50,7 @@
 ```
 * En Firefox y Chrome se debe hacer solo un`<h1>` porque los demás cambian de tamaño.
 * Seguimos trabajando con el archivo primera_web.html
+
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo 5
 ### Etiquetas figure y figcaption,Nuevas y viejas etiquetas
@@ -67,6 +70,7 @@
 | `<address></address>`| Para información de contacto. Debe ir dentro del **footer** |
 |`<time></time>`| Representa fecha y hora`<time datetime="2014-09-11">`|
 * Seguimos trabajando con el archivo primera_web.html.
+
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo 6 Trabajando la apariencia
 ### Evolución
@@ -104,3 +108,4 @@
 * `<style></style>` tiene prioridad sobre el archivo  en el documento, se ubica en el head.
 * ` <li style="background-color: deepskyblue">` estilo en linea tiene prioridad sobre head y el archivo.
 * Seguimos trabajando con primera_web.html y se ha modifcado miHojaDeEstilos.css
+[Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
