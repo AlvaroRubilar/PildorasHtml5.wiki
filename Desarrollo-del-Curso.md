@@ -3,6 +3,7 @@
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo 2 Conceptos Básicos.
 * Creación archivo primera_web.html
+
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo 3
 * Etiquetas title, link y estructura del cuerpo
@@ -71,6 +72,7 @@
 |`<time></time>`| Representa fecha y hora`<time datetime="2014-09-11">`|
 * Seguimos trabajando con el archivo primera_web.html.
 
+
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo 6 Trabajando la apariencia
 ### Evolución
@@ -95,6 +97,8 @@
 
 * Hay selectores por etiqueta( body, h1, etc.), por id o por clase.
 * seguimos trabajando con primera_web.html y se ha incorporado miHojaDeEstilos.css
+
+
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
 ## Vídeo 7 Modelo caja-contenedor. Float, margin y padding
 * `display: inline;` se distribuyen de forma horizontal y desaparecen los puntos
@@ -108,4 +112,6 @@
 * `<style></style>` tiene prioridad sobre el archivo  en el documento, se ubica en el head.
 * ` <li style="background-color: deepskyblue">` estilo en linea tiene prioridad sobre head y el archivo.
 * Seguimos trabajando con primera_web.html y se ha modifcado miHojaDeEstilos.css
+
+
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
