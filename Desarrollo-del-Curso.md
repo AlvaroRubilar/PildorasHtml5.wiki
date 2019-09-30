@@ -180,3 +180,10 @@
   }
 
 ```
+* Borde exterior
+```css
+#principal{
+      outline: 2px dashed rgba(24, 7, 172, 0.9);
+      outline-offset: 15px;
+   }
+````
