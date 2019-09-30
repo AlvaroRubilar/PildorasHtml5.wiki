@@ -172,3 +172,11 @@
   }
 
 ```
+* Transparencia de color 
+```css
+#título{
+
+      color: rgba(10, 10, 10, 0.9);
+  }
+
+```
