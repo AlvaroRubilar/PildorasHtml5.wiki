@@ -186,4 +186,28 @@
       outline: 2px dashed rgba(24, 7, 172, 0.9);
       outline-offset: 15px;
    }
-````
+```
+* Escalas
+```css
+#principal{
+      -moz-transform: scale(0.5,-1);
+   }
+```
+* Rotación
+```css
+#principal{
+       -moz-transform: rotate(22deg);
+   }
+```
+* Perspectiva o skew
+```css
+#principal{
+        -moz-transform: skew(28deg);
+   }
+```
+* Rotación animada ` -moz-transition: -moz-transform 2s case 0.5s;`
+``` css
+ #principal:hover{
+    -moz-transform: rotate(5deg);
+  }
+```
