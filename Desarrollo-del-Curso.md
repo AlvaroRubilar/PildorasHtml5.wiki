@@ -157,10 +157,18 @@
 ```
 * Degradado lineal según el explorador
 ```css
-#principal
-{     background: -moz-linear-gradient(left, blue 70% , azure );/*mozilla*/
+#principal{
+      background: -moz-linear-gradient(left, blue 70% , azure );/*mozilla*/
       background: -webkit-linear-gradient(left, blue , azure  );/* chrome y edge*/
       background: -ms-linear-gradient(left, blue, azure);
       background: -o-linear-gradient(left, blue, azure);/* opera */
   }
+```
+* Degradado radial según explorador
+```css
+#principal{
+      background: -moz-radial-gradient(center,circle, salmon, yellow);
+      background: -webkit-radial-gradient(center,ellipse, red,rgb(231, 248, 133));
+  }
+
 ```
