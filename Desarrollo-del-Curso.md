@@ -115,7 +115,7 @@
 
 
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
-## Vídeo 8 CSS3: Nuevos selectores, Nuevas Reglas
+## Vídeo 8 CSS3: Nuevos Selectores, Nuevas Reglas
 
 * El selector de clase `.miestilo` se puede aplicar a varios elementos, en cambio el selector de id `#mi estilo` solo se aplica a un elemento.
 * Se aplica el selector CSS atributo valor ` p[name="misElementos"]`.
@@ -147,3 +147,11 @@
 ```
 
 [Volver](https://github.com/AlvaroRubilar/PildorasHtml5/wiki/Desarrollo-del-Curso#desarrollo-del-curso)
+## Vídeo 9 CSS3: Degradados, Transisicones y Efectos Dinámicos
+* Usar fuente propia en CSS
+```css
+ @font-face{
+    font-family:"MiPropiaFuente";
+    src:url("BAUHS93.TTF")format('opentype');
+  }
+```
