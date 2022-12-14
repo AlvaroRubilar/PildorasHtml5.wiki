@@ -91,4 +91,5 @@ Welcome to the PildorasHtml5 wiki!
 * Manifiesto.
 * Categorías.
 * Comentarios.
+$x^2+5x+10$
 
